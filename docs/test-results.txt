@@ -1,0 +1,15 @@
+=== RUN   TestProtocol
+--- PASS: TestProtocol (0.00s)
+=== RUN   TestActualTCP
+--- PASS: TestActualTCP (0.00s)
+=== RUN   TestSDKDiscovery
+--- PASS: TestSDKDiscovery (0.00s)
+=== RUN   TestMockLifecycle
+--- PASS: TestMockLifecycle (3.00s)
+=== RUN   TestActualMQTTWireFixture
+--- PASS: TestActualMQTTWireFixture (0.00s)
+=== RUN   TestLocalMQTTWire
+    mqtt_test.go:21: mosquitto not available
+--- SKIP: TestLocalMQTTWire (0.00s)
+PASS
+ok  	github.com/ThingsPanel/thingspanel-connector-danfoss-tlx-local	3.014s

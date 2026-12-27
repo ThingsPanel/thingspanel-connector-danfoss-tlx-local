@@ -1,0 +1,1 @@
+{"host":"192.0.2.10","port":4196,"node":"c-6-b1","power_mode":"aggregate","include_energy":true,"include_phase_values":false,"timeout_seconds":15,"interval_seconds":30}
