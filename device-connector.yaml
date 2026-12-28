@@ -4,9 +4,9 @@ metadata:
   name: danfoss-tlx-local
   displayName: "Danfoss TripleLynx TLX（只读）"
   connectorKey: danfoss-tlx-local
-  version: "1.0.0"
+  version: "1.0.1"
 spec:
-  image: registry.example.com/thingspanel/thingspanel-connector-danfoss-tlx-local:1.0.0
+  image: registry.example.com/thingspanel/thingspanel-connector-danfoss-tlx-local:1.0.1
   httpPort: 9001
   healthCheckPath: /health
   mqttTopicPrefix: "plugin/danfoss-tlx-local/"
@@ -17,7 +17,7 @@ spec:
   envVars:
     LOG_LEVEL: "info"
     SERVICE_SYNC_INTERVAL: "60s"
-    DANFOSS_ALLOWED_CIDRS: "192.0.2.10/32"
+    DANFOSS_ALLOWED_CIDRS: ""
   resources:
     cpuRequest: "100m"
     memoryRequest: "64Mi"
